@@ -1,0 +1,7 @@
+const { VITE_AMBIENTE: AMBIENTE, VITE_APIGATEWAY_URI: APIGATEWAY_URI } =
+  import.meta.env;
+
+export const ENVIRONMENT = {
+  AMBIENTE,
+  APIGATEWAY_URI,
+};
